@@ -18,4 +18,4 @@ Builds every image in the profile README (`../assets/*.svg`), light and dark: th
 ## Source
 
 - `source/geist-latin.woff2`: Geist (latin, variable), SIL Open Font License, by Vercel.
-- `source/avatar.png`, `source/logos/`: from requixite.my.id.
+- `source/avatar.png`, `source/logos/`: from requixite.com.
