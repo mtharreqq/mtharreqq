@@ -232,7 +232,7 @@ function svg(w, h, css, body, title) {
 }
 
 const PILLS = [
-  ["site", "requixite.my.id", "globe", true, "requixite.my.id", 2.1, BX], // inset lines it up with the bubbles
+  ["site", "requixite.com", "globe", true, "requixite.com", 2.1, BX], // inset lines it up with the bubbles
   ["email", "", "mail", false, "Email", 2.15],
   ["x", "", "x", false, "X @tooreeq", 2.2],
   ["linkedin", "", "linkedin", false, "LinkedIn", 2.25],
